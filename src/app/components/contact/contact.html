@@ -1,0 +1,25 @@
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="section-inner contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Ready to discuss a website, app, cloud system, or automation project?</h2>
+      <p>
+        Send through your project enquiry and AAEM Technologies will respond with the next practical step.
+      </p>
+    </div>
+
+    <article class="contact-card card">
+      @for (item of contactItems; track item.label) {
+        <div class="contact-row">
+          <span>{{ item.label }}</span>
+          @if (item.href) {
+            <a [href]="item.href">{{ item.value }}</a>
+          } @else {
+            <strong>{{ item.value }}</strong>
+          }
+        </div>
+      }
+      <a class="button button-primary" [href]="quoteMailto">Email Us</a>
+    </article>
+  </div>
+</section>

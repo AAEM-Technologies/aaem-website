@@ -1,0 +1,14 @@
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="AAEM Technologies home">
+    <span class="brand-mark">A</span>
+    <span>AAEM Technologies</span>
+  </a>
+
+  <nav aria-label="Primary navigation">
+    @for (item of navItems; track item.href) {
+      <a [href]="item.href">{{ item.label }}</a>
+    }
+  </nav>
+
+  <a class="button button-primary" href="#contact">Contact</a>
+</header>

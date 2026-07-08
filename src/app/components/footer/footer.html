@@ -1,0 +1,19 @@
+<footer class="site-footer">
+  <div class="section-inner footer-grid">
+    <div>
+      <strong>AAEM Technologies</strong>
+      <p>Websites, apps and cloud software.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      @for (item of navItems; track item.href) {
+        <a [href]="item.href">{{ item.label }}</a>
+      }
+    </nav>
+  </div>
+
+  <div class="section-inner footer-bottom">
+    <span>&copy; {{ year }} AAEM Technologies.</span>
+    <span>AAEM Technologies is a registered business name in Australia.</span>
+  </div>
+</footer>

@@ -1,0 +1,53 @@
+.portfolio-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+  gap: 0.9rem;
+}
+
+.featured {
+  display: flex;
+  min-height: 18rem;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #0b1528;
+}
+
+.project-label {
+  margin: 0 0 auto;
+  color: #67e8f9;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.4rem;
+}
+
+.tag-list span {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid rgba(103, 232, 249, 0.24);
+  border-radius: 999px;
+  background: transparent;
+  color: #cffafe;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.placeholder-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.compact-project {
+  min-height: 7rem;
+}
+
+@media (max-width: 900px) {
+  .portfolio-layout {
+    grid-template-columns: 1fr;
+  }
+}

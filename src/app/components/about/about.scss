@@ -1,0 +1,81 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 1fr);
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: start;
+}
+
+.about-copy {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.skill-list span {
+  padding: 0.62rem 0.85rem;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.74);
+  color: #dbeafe;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.why-panel {
+  padding: clamp(1.1rem, 3vw, 1.5rem);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
+  background: #0b1528;
+}
+
+.why-panel h2 {
+  font-size: clamp(1.55rem, 3vw, 2.35rem);
+}
+
+.reason-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.reason-card {
+  min-height: 7.4rem;
+  padding: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 12px;
+  background: transparent;
+}
+
+.reason-card span {
+  display: block;
+  width: 2.2rem;
+  height: 0.28rem;
+  margin-bottom: 1.1rem;
+  border-radius: 999px;
+  background: #22d3ee;
+}
+
+.reason-card h3 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .reason-grid {
+    grid-template-columns: 1fr;
+  }
+}
