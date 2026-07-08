@@ -71,7 +71,7 @@ h1 {
 
 .capability-row span::before {
   color: #22d3ee;
-  content: '• ';
+  content: '- ';
 }
 
 @media (max-width: 900px) {
@@ -81,11 +81,48 @@ h1 {
 }
 
 @media (max-width: 560px) {
+  .hero {
+    padding-top: 2.6rem;
+  }
+
+  .hero-grid {
+    gap: 1.4rem;
+  }
+
   h1 {
-    font-size: 2.35rem;
+    font-size: 2rem;
+    line-height: 1.12;
+  }
+
+  .hero-text {
+    margin-top: 1rem;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .hero-actions {
+    gap: 0.65rem;
+    margin-top: 1.35rem;
   }
 
   .hero-actions .button {
     width: 100%;
+  }
+
+  .hero-panel {
+    padding: 1rem;
+    border-radius: 12px;
+  }
+
+  .hero-panel h2 {
+    font-size: 1.15rem;
+  }
+
+  .capability-list {
+    gap: 0;
+  }
+
+  .capability-row {
+    padding: 0.68rem 0;
   }
 }

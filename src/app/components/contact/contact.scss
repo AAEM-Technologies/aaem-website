@@ -52,3 +52,23 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 560px) {
+  .contact p {
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .contact-card {
+    gap: 0.85rem;
+  }
+
+  .contact-row a,
+  .contact-row strong {
+    font-size: 0.96rem;
+  }
+
+  .contact-card .button {
+    width: 100%;
+  }
+}

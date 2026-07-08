@@ -23,7 +23,8 @@
   display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
+  max-height: 420px;
+  object-fit: contain;
 }
 
 .project-content {
@@ -112,13 +113,31 @@
 @media (max-width: 640px) {
   .featured {
     grid-template-columns: 1fr;
+    gap: 1rem;
+    min-height: auto;
   }
 
   .project-image img {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 4 / 3;
+    max-height: 300px;
   }
 
   .placeholder-grid {
     grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .tag-list,
+  .mini-tag-list {
+    gap: 0.4rem;
+  }
+
+  .tag-list span,
+  .mini-tag-list span {
+    font-size: 0.76rem;
+  }
+
+  .project-link {
+    width: 100%;
   }
 }

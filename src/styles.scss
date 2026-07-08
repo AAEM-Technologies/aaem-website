@@ -147,10 +147,34 @@ p {
 
 @media (max-width: 560px) {
   .section-inner {
-    width: min(100% - 1rem, 1180px);
+    width: min(100% - 1.25rem, 1120px);
   }
 
   .section {
-    padding: 3.8rem 0;
+    padding: 3rem 0;
+  }
+
+  .section-heading {
+    margin-bottom: 1.45rem;
+  }
+
+  .eyebrow {
+    margin-bottom: 0.65rem;
+    font-size: 0.72rem;
+  }
+
+  h2 {
+    font-size: 1.72rem;
+    line-height: 1.18;
+  }
+
+  h3 {
+    font-size: 1.08rem;
+  }
+
+  .card,
+  .service-card {
+    padding: 1rem;
+    border-radius: 12px;
   }
 }

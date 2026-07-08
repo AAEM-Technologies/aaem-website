@@ -77,15 +77,37 @@ nav a:focus-visible {
 
 @media (max-width: 560px) {
   .site-header {
-    padding-inline: 1rem;
+    gap: 0.7rem;
+    padding: 0.7rem 0.75rem;
   }
 
   .brand {
-    font-size: 0.94rem;
+    gap: 0.55rem;
+    font-size: 0.9rem;
+  }
+
+  .brand-mark {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 8px;
+  }
+
+  nav {
+    gap: 0.15rem;
+    padding-top: 0;
+    scrollbar-width: none;
+  }
+
+  nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  nav a {
+    padding: 0.55rem 0.65rem;
+    font-size: 0.84rem;
   }
 
   .site-header > .button {
-    width: 100%;
-    justify-content: center;
+    display: none;
   }
 }
