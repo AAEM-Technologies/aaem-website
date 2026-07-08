@@ -2,17 +2,35 @@
   <div class="section-inner">
     <div class="section-heading">
       <p class="eyebrow">Portfolio</p>
-      <h2 id="portfolio-title">Selected work and project categories.</h2>
+      <h2 id="portfolio-title">Project examples for businesses that need practical digital solutions.</h2>
     </div>
 
     <div class="portfolio-layout">
       <article class="featured card">
-        <p class="project-label">Featured project</p>
-        <h3>{{ featuredProject.title }}</h3>
-        <p>{{ featuredProject.description }}</p>
-        <div class="tag-list" aria-label="Project technologies">
-          @for (tag of featuredProject.tags; track tag) {
-            <span>{{ tag }}</span>
+        <div class="project-image">
+          <img
+            src="/images/finance-tracker/finance-tracker-app.png"
+            alt="Finance Tracker App interface preview"
+          />
+        </div>
+        <div class="project-content">
+          <p class="project-label">Featured project</p>
+          <h3>{{ featuredProject.title }}</h3>
+          <p>{{ featuredProject.description }}</p>
+          <div class="tag-list" aria-label="Project technologies">
+            @for (tag of featuredProject.tags; track tag) {
+              <span>{{ tag }}</span>
+            }
+          </div>
+          @if (featuredProject.url) {
+            <a
+              class="project-link"
+              [href]="featuredProject.url"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {{ featuredProject.urlLabel || 'View project' }}
+            </a>
           }
         </div>
       </article>
@@ -22,6 +40,11 @@
           <article class="card compact-project">
             <h3>{{ project.title }}</h3>
             <p>{{ project.description }}</p>
+            <div class="mini-tag-list" aria-label="Project example features">
+              @for (tag of project.tags; track tag) {
+                <span>{{ tag }}</span>
+              }
+            </div>
           </article>
         }
       </div>

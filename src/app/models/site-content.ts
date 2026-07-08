@@ -12,6 +12,8 @@ export interface ProjectCard {
   title: string;
   description: string;
   tags?: string[];
+  url?: string;
+  urlLabel?: string;
 }
 
 export interface ContactItem {
@@ -60,20 +62,40 @@ export const featuredProject: ProjectCard = {
   description:
     'A personal finance tracking app designed to help users manage income, expenses, budgets, debts, and financial goals.',
   tags: ['Angular', 'Ionic', 'Firebase', 'Android', 'Finance'],
+  url: 'https://play.google.com/store/apps/details?id=com.alirizi.financetracker&pcampaignid=web_share',
+  urlLabel: 'View App',
 };
 
 export const portfolioPlaceholders: ProjectCard[] = [
   {
-    title: 'Business Website Projects',
-    description: 'Responsive websites built for clear messaging, trust, and conversion.',
+    title: 'Small Business Website',
+    description: 'A clean website for service businesses with clear pages, contact actions, and mobile-first design.',
+    tags: ['Angular', 'SEO', 'Responsive'],
   },
   {
-    title: 'Custom App Projects',
-    description: 'Business tools and mobile applications shaped around practical workflows.',
+    title: 'Booking & Enquiry System',
+    description: 'A simple online system for capturing customer enquiries, appointments, and follow-ups.',
+    tags: ['Forms', 'Email', 'Automation'],
   },
   {
-    title: 'Cloud/API Projects',
-    description: 'Cloud integrations and backend services designed for dependable operations.',
+    title: 'Business Dashboard',
+    description: 'A secure dashboard for tracking jobs, customers, invoices, reports, and daily operations.',
+    tags: ['Angular', '.NET API', 'Cloud'],
+  },
+  {
+    title: 'Inventory Management Tool',
+    description: 'Custom software to manage stock, suppliers, product data, and internal business workflows.',
+    tags: ['Custom Software', 'Database', 'Reports'],
+  },
+  {
+    title: 'Cloud API Integration',
+    description: 'Backend APIs and integrations that connect websites, apps, payment tools, and third-party platforms.',
+    tags: ['API', 'Azure', 'Integrations'],
+  },
+  {
+    title: 'AI Admin Assistant',
+    description: 'AI automation to help summarise enquiries, draft replies, organise data, and reduce repetitive admin.',
+    tags: ['AI', 'Automation', 'Productivity'],
   },
 ];
 
@@ -99,6 +121,11 @@ export const contactItems: ContactItem[] = [
     label: 'Email',
     value: 'aaentechnologies@gmail.com',
     href: 'mailto:aaentechnologies@gmail.com',
+  },
+  {
+    label: 'Phone',
+    value: '+61 409 519 501',
+    href: 'tel:+61409519501',
   },
   {
     label: 'Website',
