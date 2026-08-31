@@ -62,8 +62,35 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-  background: rgba(148, 163, 184, 0.1);
+  background: rgba(255, 180, 84, 0.1);
   color: #ffffff;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 999px;
+  color: #9aa3b7;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #4ade80;
+  box-shadow: 0 0 8px #4ade80;
 }
 
 @media (max-width: 860px) {
@@ -80,6 +107,12 @@ nav a:focus-visible {
 
   nav a {
     flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .status-pill {
+    display: none;
   }
 }
 
@@ -115,7 +148,8 @@ nav a:focus-visible {
     font-size: 0.84rem;
   }
 
-  .site-header > .button {
-    display: none;
+  .header-actions .button {
+    padding: 0.6rem 0.85rem;
+    font-size: 0.85rem;
   }
 }

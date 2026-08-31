@@ -1,14 +1,14 @@
 <section class="hero section" id="home" aria-labelledby="hero-title">
   <div class="section-inner hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">Melbourne software and web development</p>
+      <p class="eyebrow">Melbourne, Australia</p>
       <h1 id="hero-title">We build websites, apps and software that help small businesses work better.</h1>
       <p class="hero-text">
         AAEM Technologies creates modern business websites, mobile apps, cloud systems, APIs and
         AI automation for Australian businesses.
       </p>
       <div class="hero-actions" aria-label="Primary actions">
-        <a class="button button-primary" href="#contact">Contact</a>
+        <a class="button button-primary" href="#contact">Get a Quote</a>
         <a class="button button-secondary" href="#services">View Services</a>
       </div>
     </div>
@@ -24,5 +24,14 @@
         }
       </div>
     </aside>
+  </div>
+
+  <div class="section-inner trust-bar">
+    @for (stat of stats; track stat.label) {
+      <div class="trust-item">
+        <span class="trust-num">{{ stat.value }}</span>
+        <span class="trust-label">{{ stat.label }}</span>
+      </div>
+    }
   </div>
 </section>

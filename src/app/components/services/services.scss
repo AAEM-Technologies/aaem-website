@@ -8,6 +8,10 @@
   min-height: 12.5rem;
 }
 
+.service-card:hover {
+  border-color: var(--accent);
+}
+
 .service-number {
   display: inline-flex;
   align-items: center;
@@ -15,10 +19,11 @@
   width: 2.4rem;
   height: 2rem;
   border-radius: 999px;
-  background: rgba(34, 211, 238, 0.08);
-  color: #67e8f9;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
   font-size: 0.82rem;
-  font-weight: 800;
+  font-weight: 500;
 }
 
 @media (max-width: 920px) {

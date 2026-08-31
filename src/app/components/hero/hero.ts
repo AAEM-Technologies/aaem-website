@@ -14,4 +14,11 @@ export class HeroComponent {
     'Cloud APIs',
     'AI automation',
   ];
+
+  protected readonly stats = [
+    { value: '100%', label: 'Australian-based' },
+    { value: '6', label: 'Core services' },
+    { value: '24h', label: 'Response time' },
+    { value: '1:1', label: 'Direct with your builder' },
+  ];
 }

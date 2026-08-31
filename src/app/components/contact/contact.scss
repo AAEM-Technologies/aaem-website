@@ -7,7 +7,7 @@
 
 .contact p {
   max-width: 620px;
-  color: #cbd5e1;
+  color: var(--muted);
   font-size: 1.05rem;
   line-height: 1.8;
 }
@@ -21,26 +21,25 @@
   display: grid;
   gap: 0.3rem;
   padding-bottom: 1rem;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  border-bottom: 1px solid var(--line);
 }
 
 .contact-row span {
-  color: #94a3b8;
-  font-size: 0.82rem;
-  font-weight: 800;
-  text-transform: uppercase;
+  color: var(--muted-faint);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
 }
 
 .contact-row a,
 .contact-row strong {
-  color: #f8fafc;
+  color: var(--heading);
   font-size: 1.02rem;
   overflow-wrap: anywhere;
   text-decoration: none;
 }
 
 .contact-row a:hover {
-  color: #67e8f9;
+  color: var(--accent);
 }
 
 .contact-card .button {

@@ -107,6 +107,7 @@ export const skills = [
   'Mobile apps',
   'Cloud systems',
   'AI automation',
+  'Wordpress'
 ];
 
 export const reasons = [
@@ -119,13 +120,13 @@ export const reasons = [
 export const contactItems: ContactItem[] = [
   {
     label: 'Email',
-    value: 'aaentechnologies@gmail.com',
-    href: 'mailto:aaentechnologies@gmail.com',
+    value: 'aaemtechnologies@gmail.com',
+    href: 'mailto:aaemtechnologies@gmail.com',
   },
   {
     label: 'Phone',
-    value: '+61 409 519 501',
-    href: 'tel:+61409519501',
+    value: '+61 412 067 731',
+    href: 'tel:+61412067731',
   },
   {
     label: 'Website',
@@ -139,4 +140,4 @@ export const contactItems: ContactItem[] = [
 ];
 
 export const quoteMailto =
-  'mailto:aaemtechnologies@gmail.com?subject=Project%20Enquiry%20-%20AAEM%20Technologies';
+  'mailto:hello@aaemtechnologies.com?subject=Project%20Enquiry%20-%20AAEM%20Technologies';
