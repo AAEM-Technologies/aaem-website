@@ -120,8 +120,8 @@ export const reasons = [
 export const contactItems: ContactItem[] = [
   {
     label: 'Email',
-    value: 'aaemtechnologies@gmail.com',
-    href: 'mailto:aaemtechnologies@gmail.com',
+    value: 'contact@aaemtechnologies.com',
+    href: 'mailto:contact@aaemtechnologies.com',
   },
   {
     label: 'Phone',
