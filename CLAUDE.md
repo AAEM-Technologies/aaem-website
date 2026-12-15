@@ -12,7 +12,7 @@ npx ng test --include "src/app/app.spec.ts"  # single spec file
 npx ng build --configuration production --output-path dist/cloudflare   # Cloudflare Pages build
 ```
 
-Cloudflare Pages settings: preset Angular, production branch `main`, output directory `dist/cloudflare/browser`. Domain: `aaemtechnologies.com`.
+Cloudflare Pages settings: preset Angular, production branch `main`, output directory `dist/cloudflare/browser`. Domain: `aaemtechnologies.com`. Deploys automatically from AAEM-Technologies/aaem-website.
 
 ## Architecture
 
