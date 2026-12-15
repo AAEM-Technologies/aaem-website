@@ -125,8 +125,9 @@ export const contactItems: ContactItem[] = [
   },
   {
     label: 'Phone',
-    value: '+61 412 067 731',
-    href: 'tel:+61412067731',
+    value: '+61 458 089 205',
+    
+    href: 'tel:+61458089205',
   },
   {
     label: 'Website',

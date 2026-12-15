@@ -42,3 +42,22 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Secrets: never commit environment files or key material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+service-account*.json
+*serviceAccount*.json
+*-adminsdk-*.json
+*credentials*.json
+.dev.vars
+.wrangler/
+.firebase/
+.firebaserc
