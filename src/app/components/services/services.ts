@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
 
-import { agentJobs, buildServices } from '../../models/site-content';
+import { services } from '../../models/site-content';
 
 @Component({
   selector: 'app-services',
+  imports: [],
   templateUrl: './services.html',
   styleUrl: './services.scss',
 })
 export class ServicesComponent {
-  protected readonly agentJobs = agentJobs;
-  protected readonly buildServices = buildServices;
+  protected readonly services = services;
 }

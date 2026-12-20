@@ -1,16 +1,37 @@
-<section id="home" aria-labelledby="hero-title">
-  <div class="section-inner intro">
-    <h1 id="hero-title"><span>AI agents do the admin.</span> <span>You make the calls.</span></h1>
-    <div class="pitch">
-      <p>
-        We build teams of AI agents for small businesses. A manager agent hands out the work,
-        specialist agents do it, and anything important waits for your approval.
+<section class="hero section" id="home" aria-labelledby="hero-title">
+  <div class="section-inner hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Melbourne, Australia</p>
+      <h1 id="hero-title">We build websites, apps and software that help small businesses work better.</h1>
+      <p class="hero-text">
+        AAEM Technologies creates modern business websites, mobile apps, cloud systems, APIs and
+        AI automation for Australian businesses.
       </p>
-      <div class="actions">
-        <a class="button" href="#contact">Get a quote</a>
-        <a class="button button-quiet" href="#services">See what agents do</a>
+      <div class="hero-actions" aria-label="Primary actions">
+        <a class="button button-primary" href="#contact">Get a Quote</a>
+        <a class="button button-secondary" href="#services">View Services</a>
       </div>
     </div>
+
+    <aside class="hero-panel" aria-label="What AAEM Technologies does">
+      <h2>What we do</h2>
+      <p>Clear, reliable digital solutions for everyday business problems.</p>
+      <div class="capability-list">
+        @for (capability of capabilities; track capability) {
+          <div class="capability-row">
+            <span>{{ capability }}</span>
+          </div>
+        }
+      </div>
+    </aside>
   </div>
-  <app-agent-board />
+
+  <div class="section-inner trust-bar">
+    @for (stat of stats; track stat.label) {
+      <div class="trust-item">
+        <span class="trust-num">{{ stat.value }}</span>
+        <span class="trust-label">{{ stat.label }}</span>
+      </div>
+    }
+  </div>
 </section>

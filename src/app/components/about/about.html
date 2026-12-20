@@ -1,0 +1,31 @@
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="section-inner about-grid">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="about-title">Practical digital solutions for growing businesses.</h2>
+      <p class="about-copy">
+        AAEM Technologies is focused on building practical digital solutions for businesses. We combine
+        modern frontend development, backend systems, cloud services, and mobile app experience to deliver
+        reliable software that solves real problems.
+      </p>
+      <div class="skill-list" aria-label="Technical skills">
+        @for (skill of skills; track skill) {
+          <span>{{ skill }}</span>
+        }
+      </div>
+    </div>
+
+    <div class="why-panel" aria-labelledby="why-title">
+      <p class="eyebrow">Why choose us</p>
+      <h2 id="why-title">Designed with business value and long-term reliability in mind.</h2>
+      <div class="reason-grid">
+        @for (reason of reasons; track reason) {
+          <article class="reason-card">
+            <span aria-hidden="true"></span>
+            <h3>{{ reason }}</h3>
+          </article>
+        }
+      </div>
+    </div>
+  </div>
+</section>
