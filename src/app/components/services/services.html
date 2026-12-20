@@ -1,18 +1,36 @@
 <section class="section" id="services" aria-labelledby="services-title">
   <div class="section-inner">
-    <div class="section-heading">
-      <p class="eyebrow">Services</p>
-      <h2 id="services-title">Simple technology services for small businesses.</h2>
-    </div>
+    <h2 id="services-title">Hand over the jobs that eat your evenings</h2>
+    <p class="lead">
+      Start with one. Each job gets its own small team of agents, connected to the tools you already
+      use.
+    </p>
 
-    <div class="service-grid">
-      @for (service of services; track service.title; let index = $index) {
-        <article class="service-card">
-          <span class="service-number">0{{ index + 1 }}</span>
-          <h3>{{ service.title }}</h3>
-          <p>{{ service.description }}</p>
+    <div class="jobs">
+      @for (job of agentJobs; track job.title) {
+        <article>
+          <h3>{{ job.title }}</h3>
+          <p>{{ job.agents }}</p>
+          <p class="you"><strong>You</strong> {{ job.you }}</p>
         </article>
       }
+    </div>
+
+    <div class="build">
+      <div>
+        <h2>We build the software around them too</h2>
+        <p class="lead">
+          Agents need good systems to work with. If yours are missing, we make them.
+        </p>
+      </div>
+      <dl>
+        @for (item of buildServices; track item.title) {
+          <div>
+            <dt>{{ item.title }}</dt>
+            <dd>{{ item.text }}</dd>
+          </div>
+        }
+      </dl>
     </div>
   </div>
 </section>

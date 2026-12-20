@@ -1,144 +1,105 @@
-export interface NavItem {
+export interface LinkItem {
   label: string;
   href: string;
 }
 
-export interface ServiceCard {
-  title: string;
-  description: string;
-}
-
-export interface ProjectCard {
-  title: string;
-  description: string;
-  tags?: string[];
-  url?: string;
-  urlLabel?: string;
-}
-
-export interface ContactItem {
-  label: string;
-  value: string;
-  href?: string;
-}
-
-export const navItems: NavItem[] = [
-  { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Portfolio', href: '#portfolio' },
-  { label: 'About', href: '#about' },
+export const navItems: LinkItem[] = [
+  { label: 'What agents do', href: '#services' },
+  { label: 'How it works', href: '#process' },
+  { label: 'Our work', href: '#portfolio' },
   { label: 'Contact', href: '#contact' },
 ];
 
-export const services: ServiceCard[] = [
+/** Jobs an agent team can take on, and the point where the owner decides. */
+export const agentJobs = [
   {
-    title: 'Website Development',
-    description: 'Professional business websites, landing pages, and responsive web experiences.',
+    title: 'Calls and enquiries',
+    agents:
+      'Reply to missed calls, web forms and emails, ask the right questions and pass on the details.',
+    you: 'Take over any conversation',
   },
   {
-    title: 'Mobile App Development',
-    description: 'Android and cross-platform app development for real-world business problems.',
+    title: 'Quotes and proposals',
+    agents: 'Turn an enquiry into a draft quote using your price list and past jobs.',
+    you: 'Approve the price before it goes out',
   },
   {
-    title: 'Custom Software',
-    description: 'Tailored systems to automate workflows, manage data, and improve operations.',
+    title: 'Bookings and reminders',
+    agents: 'Offer open times, update the calendar and remind customers before the visit.',
+    you: 'Set the hours and the rules',
   },
   {
-    title: 'Cloud & API Development',
-    description: 'Secure backend APIs, cloud integrations, and scalable application architecture.',
+    title: 'Invoices and follow-up',
+    agents: 'Prepare invoices, match payments and write polite reminders for late ones.',
+    you: 'Approve reminders and write-offs',
   },
   {
-    title: 'AI Automation',
-    description: 'AI-powered tools, assistants, and workflow automation for small businesses.',
+    title: 'Leads and tenders',
+    agents: 'Watch for work that suits you, pull out the requirements and draft a response.',
+    you: 'Decide what to bid on',
   },
   {
-    title: 'Maintenance & Support',
-    description: 'Ongoing improvements, bug fixes, hosting support, and technical guidance.',
-  },
-];
-
-export const featuredProject: ProjectCard = {
-  title: 'Finance Tracker App',
-  description:
-    'A personal finance tracking app designed to help users manage income, expenses, budgets, debts, and financial goals.',
-  tags: ['Angular', 'Ionic', 'Firebase', 'Android', 'Finance'],
-  url: 'https://play.google.com/store/apps/details?id=com.alirizi.financetracker&pcampaignid=web_share',
-  urlLabel: 'View App',
-};
-
-export const portfolioPlaceholders: ProjectCard[] = [
-  {
-    title: 'Small Business Website',
-    description: 'A clean website for service businesses with clear pages, contact actions, and mobile-first design.',
-    tags: ['Angular', 'SEO', 'Responsive'],
-  },
-  {
-    title: 'Booking & Enquiry System',
-    description: 'A simple online system for capturing customer enquiries, appointments, and follow-ups.',
-    tags: ['Forms', 'Email', 'Automation'],
-  },
-  {
-    title: 'Business Dashboard',
-    description: 'A secure dashboard for tracking jobs, customers, invoices, reports, and daily operations.',
-    tags: ['Angular', '.NET API', 'Cloud'],
-  },
-  {
-    title: 'Inventory Management Tool',
-    description: 'Custom software to manage stock, suppliers, product data, and internal business workflows.',
-    tags: ['Custom Software', 'Database', 'Reports'],
-  },
-  {
-    title: 'Cloud API Integration',
-    description: 'Backend APIs and integrations that connect websites, apps, payment tools, and third-party platforms.',
-    tags: ['API', 'Azure', 'Integrations'],
-  },
-  {
-    title: 'AI Admin Assistant',
-    description: 'AI automation to help summarise enquiries, draft replies, organise data, and reduce repetitive admin.',
-    tags: ['AI', 'Automation', 'Productivity'],
+    title: 'Reports and data entry',
+    agents: 'Move data between your systems and send a short summary of what changed.',
+    you: 'Choose what you want to see',
   },
 ];
 
-export const skills = [
-  'Angular',
-  '.NET / APIs',
-  'Azure',
-  'Firebase',
-  'Mobile apps',
-  'Cloud systems',
-  'AI automation',
-  'Wordpress'
-];
-
-export const reasons = [
-  'Business-focused solutions',
-  'Clean and modern design',
-  'Secure and scalable architecture',
-  'Ongoing support after launch',
-];
-
-export const contactItems: ContactItem[] = [
+export const processSteps = [
   {
-    label: 'Email',
-    value: 'contact@aaemtechnologies.com',
-    href: 'mailto:contact@aaemtechnologies.com',
+    title: 'Map the job',
+    text: 'We walk through one time-consuming task with you: who does it, which tools it touches, where it goes wrong.',
   },
   {
-    label: 'Phone',
-    value: '+61 458 089 205',
-    
-    href: 'tel:+61458089205',
+    title: 'Build the team',
+    text: 'We build the agents for that task, connect them to your tools and set what each one may do.',
   },
   {
-    label: 'Website',
-    value: 'aaemtechnologies.com',
-    href: 'https://aaemtechnologies.com',
+    title: 'Run it beside you',
+    text: 'The agents draft and you check every result. We fix what they get wrong before anything goes live.',
   },
   {
-    label: 'Location',
-    value: 'Melbourne, Australia',
+    title: 'Hand over the routine',
+    text: 'Routine steps run on their own. Important ones still wait for you, and we keep supporting it.',
   },
 ];
 
-export const quoteMailto =
-  'mailto:hello@aaemtechnologies.com?subject=Project%20Enquiry%20-%20AAEM%20Technologies';
+export const safeguards = [
+  {
+    title: 'Approval before action',
+    text: 'You pick the steps that need your yes, such as sending a price or moving money.',
+  },
+  {
+    title: 'Only the access it needs',
+    text: 'Each agent gets the tools for its own task and nothing else.',
+  },
+  {
+    title: 'A record of every step',
+    text: 'You can look back at what each agent did, when, and what it was working from.',
+  },
+  {
+    title: 'A person when it is unsure',
+    text: 'When something does not fit the rules, the job stops and comes to you.',
+  },
+];
+
+export const buildServices = [
+  { title: 'Websites', text: 'Business sites and landing pages that work on every screen.' },
+  { title: 'Mobile apps', text: 'Android and cross-platform apps for customers or staff.' },
+  {
+    title: 'Custom software',
+    text: 'Dashboards, booking systems and inventory tools built around how you work.',
+  },
+  {
+    title: 'Cloud and APIs',
+    text: 'Secure back ends, and connections between the tools you already use.',
+  },
+  { title: 'Support', text: 'Hosting, fixes and improvements after launch.' },
+];
+
+export const contactEmail = 'contact@aaemtechnologies.com';
+
+export const contactItems: { label: string; value: string; href: string }[] = [
+  { label: 'Email', value: contactEmail, href: 'mailto:' + contactEmail },
+  { label: 'Phone', value: '+61 458 089 205', href: 'tel:+61458089205' },
+];
