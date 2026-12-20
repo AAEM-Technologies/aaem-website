@@ -1,25 +1,42 @@
 <section class="section contact" id="contact" aria-labelledby="contact-title">
-  <div class="section-inner contact-grid">
+  <div class="section-inner layout">
     <div>
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-title">Ready to discuss a website, app, cloud system, or automation project?</h2>
-      <p>
-        Send through your project enquiry and AAEM Technologies will respond with the next practical step.
+      <h2 id="contact-title">Which job would you hand over first?</h2>
+      <p class="lead">
+        Tell us about it in a few lines. We will reply with whether agents suit it and what the next
+        step is.
       </p>
+      <dl>
+        @for (item of contactItems; track item.label) {
+          <div>
+            <dt>{{ item.label }}</dt>
+            <dd>
+              <a [href]="item.href">{{ item.value }}</a>
+            </dd>
+          </div>
+        }
+      </dl>
     </div>
 
-    <article class="contact-card card">
-      @for (item of contactItems; track item.label) {
-        <div class="contact-row">
-          <span>{{ item.label }}</span>
-          @if (item.href) {
-            <a [href]="item.href">{{ item.value }}</a>
-          } @else {
-            <strong>{{ item.value }}</strong>
-          }
-        </div>
-      }
-      <a class="button button-primary" [href]="quoteMailto">Email Us</a>
-    </article>
+    <form (submit)="compose($event)">
+      <label for="name">Your name</label>
+      <input id="name" name="name" autocomplete="name" required />
+
+      <label for="job">The job that takes too long</label>
+      <textarea id="job" name="job" rows="4" required></textarea>
+
+      <label for="tools">Tools you use now (optional)</label>
+      <input id="tools" name="tools" placeholder="Xero, Gmail, spreadsheets" />
+
+      <button type="submit" class="button">Write the email</button>
+      <p role="status">
+        @if (opened()) {
+          Your email app should now be open with the message ready to send. If it is not, write to
+          {{ contactEmail }}.
+        } @else {
+          This opens a ready-to-send message in your email app.
+        }
+      </p>
+    </form>
   </div>
 </section>

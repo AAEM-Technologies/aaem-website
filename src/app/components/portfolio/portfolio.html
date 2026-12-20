@@ -1,53 +1,29 @@
-<section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
-  <div class="section-inner">
-    <div class="section-heading">
-      <p class="eyebrow">Portfolio</p>
-      <h2 id="portfolio-title">Project examples for businesses that need practical digital solutions.</h2>
+<section class="section" id="portfolio" aria-labelledby="portfolio-title">
+  <div class="section-inner layout">
+    <div class="shot">
+      <img
+        src="/images/finance-tracker/finance-tracker-app.png"
+        alt="Three Finance Tracker screens: progress, transactions and monthly trend"
+        loading="lazy"
+      />
     </div>
-
-    <div class="portfolio-layout">
-      <article class="featured card">
-        <div class="project-image">
-          <img
-            src="/images/finance-tracker/finance-tracker-app.png"
-            alt="Finance Tracker App interface preview"
-          />
-        </div>
-        <div class="project-content">
-          <p class="project-label">Featured project</p>
-          <h3>{{ featuredProject.title }}</h3>
-          <p>{{ featuredProject.description }}</p>
-          <div class="tag-list" aria-label="Project technologies">
-            @for (tag of featuredProject.tags; track tag) {
-              <span>{{ tag }}</span>
-            }
-          </div>
-          @if (featuredProject.url) {
-            <a
-              class="project-link"
-              [href]="featuredProject.url"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {{ featuredProject.urlLabel || 'View project' }}
-            </a>
-          }
-        </div>
-      </article>
-
-      <div class="placeholder-grid">
-        @for (project of portfolioPlaceholders; track project.title) {
-          <article class="card compact-project">
-            <h3>{{ project.title }}</h3>
-            <p>{{ project.description }}</p>
-            <div class="mini-tag-list" aria-label="Project example features">
-              @for (tag of project.tags; track tag) {
-                <span>{{ tag }}</span>
-              }
-            </div>
-          </article>
-        }
-      </div>
+    <div>
+      <h2 id="portfolio-title">Finance Tracker, live on Google Play</h2>
+      <p class="lead">
+        Our own app for managing income, expenses, budgets, debts and savings goals. Designed, built
+        and released by AAEM with Angular, Ionic and Firebase.
+      </p>
+      <a
+        class="button button-quiet"
+        href="https://play.google.com/store/apps/details?id=com.alirizi.financetracker"
+        target="_blank"
+        rel="noopener noreferrer"
+        >View on Google Play</a
+      >
+      <p class="direct">
+        We are based in Melbourne. You talk directly to the person building your project, and we
+        reply within 24 hours.
+      </p>
     </div>
   </div>
 </section>
