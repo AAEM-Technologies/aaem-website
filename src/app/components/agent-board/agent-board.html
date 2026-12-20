@@ -1,0 +1,51 @@
+<div class="board">
+  <div class="section-inner">
+    <div class="bar">
+      <p id="board-title">Try an example job</p>
+      <div class="tabs" role="group" aria-labelledby="board-title">
+        @for (item of runs; track item.tab; let i = $index) {
+          <button type="button" [attr.aria-pressed]="i === selected()" (click)="start(i)">
+            {{ item.tab }}
+          </button>
+        }
+      </div>
+    </div>
+
+    <div class="score">
+      <p class="manager">
+        <strong>Manager agent</strong>
+        <span>Hands out each step, checks the result, and stops when it needs you</span>
+      </p>
+
+      @for (lane of run().lanes; track $index) {
+        <div class="lane" [class.you]="$last" [style.grid-row]="$index + 2" aria-hidden="true">
+          {{ lane }}
+        </div>
+      }
+
+      <div class="now" [style.grid-column]="slot() + 1" aria-hidden="true"></div>
+
+      <ol>
+        @for (step of steps(); track step.text) {
+          <li
+            class="step"
+            [class.later]="step.later"
+            [class.gate]="step.gate"
+            [style.grid-column]="step.at + 1"
+            [style.grid-row]="step.lane + 2"
+          >
+            <span class="who">{{ step.who }}</span>
+            {{ step.text }}
+            @if (step.gate && waiting()) {
+              <button type="button" class="approve" (click)="approve()">{{ run().approve }}</button>
+            } @else if (step.gate && !step.later) {
+              <strong>Approved</strong>
+            }
+          </li>
+        }
+      </ol>
+    </div>
+
+    <p class="status" #statusLine tabindex="-1" role="status">{{ status() }}</p>
+  </div>
+</div>
